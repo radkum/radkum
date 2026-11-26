@@ -15,7 +15,7 @@ over a minifilter communication port. Edition 2 keeps that event protocol and ad
 MOTA file marking, Mirage decoy redirection, a guardrail for protected paths, memory-mapped write
 tracking and WFP flow telemetry, with a Driver Verifier run and host tests.
 
-## Building blocks and earlier projects
+## Kernel work
 
 - [`windows-kernel-rs`](https://github.com/radkum/windows-kernel-rs) - kernel crates plus a driver and
   minifilter example
@@ -23,13 +23,30 @@ tracking and WFP flow telemetry, with a Driver Verifier run and host tests.
 - [`sysmon-rs`](https://github.com/radkum/sysmon-rs) - process, thread, image-load and registry
   notifications
 - [`elam-rs`](https://github.com/radkum/elam-rs) - ELAM driver used as a PPL anchor
+- [`ppl-service-rs`](https://github.com/radkum/ppl-service-rs) - installs a service as PPL through ELAM
 - [`kernel-btree`](https://github.com/radkum/kernel-btree) - allocation-failure-safe `no_std` ordered
   map and set, written for kernel code
 - [`redr-rs`](https://github.com/radkum/redr-rs) - earlier endpoint-protection prototype
 
-## User-mode security tooling
+## Detection and scripting
 
+- [`ps-parser`](https://github.com/radkum/ps-parser) - PowerShell parser and deobfuscator in Rust,
+  published on crates.io
 - [`ramsi-rs`](https://github.com/radkum/ramsi-rs) - custom AMSI provider
 - [`rade-rs`](https://github.com/radkum/rade-rs) - real-time detection rule engine
-- [`ps-parser`](https://github.com/radkum/ps-parser), [`cs-parser`](https://github.com/radkum/cs-parser) -
-  PowerShell and C# parsing
+
+## Reverse engineering and research
+
+- [`IDA_ShowCallStack`](https://github.com/radkum/IDA_ShowCallStack) - IDAPython call-stack
+  reconstruction
+- [`AmsiProviderScanDisruption`](https://github.com/radkum/AmsiProviderScanDisruption) - AMSI provider
+  scan-interface research
+- [`RadoHook`](https://github.com/radkum/RadoHook) - user-mode hook engine in C++
+- [`Wacatac.B1ml`](https://github.com/radkum/Wacatac.B1ml) - educational malware sample
+
+## Teaching and talks
+
+- [`hello_audience`](https://github.com/radkum/hello_audience) - minimal Rust driver for the SFI
+  conference
+- [`sfi-2024`](https://github.com/radkum/sfi-2024) - antivirus modules for the SFI course, including a
+  behavioural minifilter
