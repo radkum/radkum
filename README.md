@@ -1,7 +1,8 @@
 # Radoslaw Kumorek
 
-Windows internals and kernel code in Rust. I build endpoint sensors end to end: minifilters,
-process/image/registry notify routines, WFP callouts, ELAM, and the user-mode side that drives them.
+Windows internals and kernel code in Rust, with a C/C++ background for user-mode tooling and binary
+formats. I build endpoint sensors end to end: minifilters, process/image/registry notify routines, WFP
+callouts, ELAM, and the user-mode side that drives them.
 
 ## The sensor, in two editions
 
@@ -34,6 +35,15 @@ tracking and WFP flow telemetry, with a Driver Verifier run and host tests.
   published on crates.io
 - [`ramsi-rs`](https://github.com/radkum/ramsi-rs) - custom AMSI provider
 - [`rade-rs`](https://github.com/radkum/rade-rs) - real-time detection rule engine
+
+## C and C++
+
+- [`RadoHook`](https://github.com/radkum/RadoHook) - user-mode inline hook engine for Windows
+  (x86/x64): prologue `jmp`, original-bytes restore, DLL performer and example executable
+- [`MsiAnalyzer`](https://github.com/radkum/MsiAnalyzer) - MSI/CFB parser that does not use `msi.dll`
+  (C++17, builds on Windows and Linux)
+- [`AntiDebugTricksRecognizer`](https://github.com/radkum/AntiDebugTricksRecognizer) - detection of
+  anti-debugging techniques (API-call analysis, hardware breakpoints, memory checks)
 
 ## Reverse engineering and research
 
